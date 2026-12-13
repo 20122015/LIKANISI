@@ -42,6 +42,7 @@ nav a.rejoindre{background:var(--a);color:#1d2a22;font-weight:700;margin-left:6p
 .btn-vert{background:var(--p);color:#fff}
 .btn-yt{background:var(--r);color:#fff}
 .btn-fb{background:#1877f2;color:#fff}
+.btn-wa{background:#25d366;color:#0b2e13}
 
 section{padding:52px 0}
 section.alt{background:#fff}
